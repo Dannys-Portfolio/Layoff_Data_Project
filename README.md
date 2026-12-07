@@ -1,6 +1,6 @@
 Overview:
 
-Company Layoffs 2020–2023: Largest Totals vs. Hardest Hits
+# Company Layoffs 2020–2023: Largest Totals vs. Hardest Hits
 
 **[Interactive dashboard on Tableau Public](https://public.tableau.com/views/Tableu_Visualization_Layoffs/Dashboard1)**
 
