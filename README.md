@@ -38,6 +38,8 @@ Using MySQL, I prepared the company layoffs dataset for analysis. I performed th
 - Removed records with insufficient data
 - Removed the temporary row_num column
 
+---
+
 Then, I explored the dataset further:
 
 - Identified the date range covered by the dataset
@@ -60,7 +62,7 @@ Then, I explored the dataset further:
   - DENSE_RANK() with PARTITION BY for yearly rankings
   - Conditional filtering of NULL values
 
-  
+---  
   
 Key Areas Explored:
 
@@ -76,6 +78,8 @@ Key Areas Explored:
 - Funding Stage:
   - I compared funding stage, number of companies, and average percentage laid off to find patterns in layoffs across different stages of company development.
 
+---
+
 Files:
 
 1.) layoffs_raw_data.csv - Original layoffs dataset (uncleaned)
@@ -85,4 +89,6 @@ Files:
 3.) layoffs_cleaned_data.csv - Final dataset (cleaned)
 
 4.) Exploratory_Data_Analysis_Script.sql — SQL queries and explanations of their use cases for this exploratory data analysis
+
+5.) dashboard_preview.png - Includes ink to interactive dashboard
 
