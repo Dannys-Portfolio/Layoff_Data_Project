@@ -1,5 +1,3 @@
-Overview:
-
 # Company Layoffs 2020–2023: Largest Totals vs. Hardest Hits
 
 **[Interactive dashboard on Tableau Public](https://public.tableau.com/views/Tableu_Visualization_Layoffs/Dashboard1)**
@@ -25,10 +23,9 @@ Map (where) · monthly trend with running total (when) · top companies, togglin
 *The sections below cover the SQL cleaning and exploratory analysis behind this dashboard.*
 
 ---
+## SQL Data Cleaning 
 
-In the Exploratory Data Analysis project, I explore and build upon the data I cleaned in my [Cleaning Layoff Data](https://github.com/Dannys-Portfolio/Cleaning_Layoff_Data.git) project.
-
-Using MySQL, I prepared the company layoffs dataset for analysis. I performed the following steps: 
+I cleaned the raw dataset in MySQL:
 
 - Removed duplicate records using ROW_NUMBER() and PARTITION BY
 - Standardized company names using TRIM()
@@ -41,8 +38,8 @@ Using MySQL, I prepared the company layoffs dataset for analysis. I performed th
 - Removed the temporary row_num column
 
 ---
-
-Then, I explored the dataset further:
+## Exploratory Analysis
+Then, I explored the cleaned data, building on my [Cleaning Layoff Data](https://github.com/Dannys-Portfolio/Cleaning_Layoff_Data.git) project:
 
 - Identified the date range covered by the dataset
 - Analyzed total layoffs by company, industry, country, year, and funding stage
@@ -92,5 +89,7 @@ Files:
 
 4.) Exploratory_Data_Analysis_Script.sql — SQL queries and explanations of their use cases for this exploratory data analysis
 
-5.) dashboard_preview.png - Includes ink to interactive dashboard
+5.) dashboard_preview.png - Screenshot of the dashboard (click it in the README to open the live version)
+
+6.) Tableu_Visualization_Layoffs.twbx - Tableau workbook
 
